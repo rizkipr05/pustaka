@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850">
+  <defs><linearGradient id="g" y2="1"><stop stop-color="#725631"/><stop offset="1" stop-color="#c59a4c"/></linearGradient></defs>
+  <rect width="600" height="850" fill="url(#g)"/><circle cx="300" cy="325" r="170" fill="#fff8d9" opacity=".1"/>
+  <path d="M300 490V290M300 390q-100-10-120-110 100-10 120 80M300 340q90-10 120-100-100-10-120 70M300 290q-65-50 0-135 65 85 0 135" fill="none" stroke="#fff5cf" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="300" y="630" fill="#fff8df" font-family="sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="4">PENGEMBANGAN DIRI</text>
+</svg>

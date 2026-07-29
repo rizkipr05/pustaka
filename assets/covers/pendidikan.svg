@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850">
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#244c73"/><stop offset="1" stop-color="#4f91a1"/></linearGradient></defs>
+  <rect width="600" height="850" fill="url(#g)"/><g fill="none" stroke="#b9e1e4" stroke-opacity=".2" stroke-width="2"><circle cx="80" cy="90" r="34"/><circle cx="520" cy="720" r="70"/><path d="M0 190h600M0 650h600"/></g>
+  <path d="M120 330l180-90 180 90-180 90zM180 370v105q120 70 240 0V370M480 330v150" fill="none" stroke="#fff" stroke-width="18" stroke-linejoin="round"/>
+  <text x="300" y="620" fill="#fff" font-family="sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="5">PENDIDIKAN</text>
+</svg>

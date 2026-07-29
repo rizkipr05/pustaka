@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850">
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#3b3026"/><stop offset="1" stop-color="#8b6844"/></linearGradient></defs>
+  <rect width="600" height="850" fill="url(#g)"/><path d="M0 120h600M0 730h600" stroke="#cfad70" stroke-width="2"/><path d="M300 180l185 95-185 95-185-95zM145 590h310M175 550h250M195 350v200M265 350v200M335 350v200M405 350v200" fill="none" stroke="#ead7ad" stroke-width="16"/>
+  <text x="300" y="675" fill="#f5e9cd" font-family="serif" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="7">SEJARAH</text>
+</svg>

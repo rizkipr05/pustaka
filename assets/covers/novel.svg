@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850">
+  <defs><linearGradient id="g" y2="1"><stop stop-color="#713f46"/><stop offset="1" stop-color="#c67d67"/></linearGradient></defs>
+  <rect width="600" height="850" fill="url(#g)"/><circle cx="500" cy="130" r="150" fill="#f3ca87" opacity=".22"/><circle cx="90" cy="740" r="210" fill="#542f42" opacity=".28"/>
+  <path d="M155 440q145-180 290 0v130q-145-75-290 0z" fill="#fff4df"/><path d="M300 330v220M170 445q65-65 130 0M430 445q-65-65-130 0" fill="none" stroke="#713f46" stroke-width="7"/>
+  <text x="300" y="660" fill="#fff7e9" font-family="serif" font-size="35" font-weight="700" text-anchor="middle" letter-spacing="9">NOVEL</text>
+  <text x="300" y="705" fill="#f2cfb9" font-family="sans-serif" font-size="16" text-anchor="middle" letter-spacing="3">PUSTAKAKU</text>
+</svg>

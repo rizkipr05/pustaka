@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#315c4b" />
+    <meta
+      name="description"
+      content="PustakaKu, aplikasi pencarian dan pengelolaan data buku berbasis API dan Firebase."
+    />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>PustakaKu — Data Buku</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Beranda PustakaKu">
+        <span class="brand-mark">P</span>
+        <span>PustakaKu<small>Temukan bacaan berikutnya</small></span>
+      </a>
+      <div class="top-actions">
+        <a class="nav-link" href="crud.html">Kelola Buku</a>
+        <a id="authLink" class="nav-link" href="login.html">Masuk</a>
+        <div id="userMenu" class="user-menu" hidden>
+          <button class="user-menu-button" type="button" aria-expanded="false">
+            <span class="user-avatar">P</span>
+            <span class="user-menu-name">Akun</span>
+            <span class="menu-chevron">⌄</span>
+          </button>
+          <div class="user-dropdown">
+            <div class="dropdown-identity">
+              <strong class="dropdown-name">Pengguna</strong>
+              <small class="dropdown-email">email</small>
+            </div>
+            <a href="profile.html"><span>♙</span> Lihat profil</a>
+            <button type="button" data-logout><span>↪</span> Keluar</button>
+          </div>
+        </div>
+        <button id="installButton" class="icon-button install-button" hidden aria-label="Instal aplikasi">↓</button>
+        <button id="themeButton" class="icon-button" aria-label="Ganti tema">☾</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">PERPUSTAKAAN DIGITAL</p>
+          <h1>Buku bagus selalu<br />layak <em>ditemukan.</em></h1>
+          <p>Cari buku, simpan favorit, dan tampilkan koleksi pribadi Anda dalam satu tempat.</p>
+        </div>
+
+        <form id="searchForm" class="search-panel">
+          <label for="searchInput">Cari buku</label>
+          <div class="search-row">
+            <span aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Judul, penulis, atau topik..." />
+            <button type="submit">Cari</button>
+          </div>
+          <div class="quick-search" aria-label="Pencarian populer">
+            <span>Populer:</span>
+            <button type="button" data-query="">Semua buku</button>
+            <button type="button" data-query="novel">Novel</button>
+            <button type="button" data-query="teknologi">Teknologi</button>
+            <button type="button" data-query="sejarah">Sejarah</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">JELAJAHI KOLEKSI</p>
+            <h2 id="resultTitle">Hasil pencarian</h2>
+            <p id="resultInfo">Memuat rekomendasi buku untuk Anda...</p>
+          </div>
+          <div class="toolbar">
+            <select id="yearFilter" aria-label="Filter tahun terbit">
+              <option value="all">Semua tahun</option>
+              <option value="new">Tahun 2000 ke atas</option>
+              <option value="classic">Sebelum tahun 2000</option>
+            </select>
+            <button id="showFavoritesButton" class="secondary-button">♡ Favorit</button>
+            <a href="crud.html" class="primary-button link-button">＋ Kelola buku</a>
+          </div>
+        </div>
+
+        <div id="statusMessage" class="status-message" role="status"></div>
+        <div id="bookGrid" class="book-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer>
+      <strong>PustakaKu</strong>
+      <span>Copyright @2026PustakaKu</span>
+    </footer>
+
+    <dialog id="detailDialog" class="modal">
+      <button class="modal-close" data-close="detailDialog" aria-label="Tutup">×</button>
+      <div id="detailContent"></div>
+    </dialog>
+
+    <script type="module" src="js/app.js?v=13"></script>
+  </body>
+</html>

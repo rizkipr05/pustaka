@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#315c4b" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Daftar — PustakaKu</title>
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-visual register-visual">
+      <a class="brand light-brand" href="index.html"><span class="brand-mark">P</span><span>PustakaKu<small>Temukan bacaan berikutnya</small></span></a>
+      <div>
+        <p class="eyebrow">MULAI KOLEKSI ANDA</p>
+        <h1>Satu akun, banyak cerita.</h1>
+        <p>Buat akun gratis untuk menyimpan favorit dan mengelola koleksi buku pribadi.</p>
+      </div>
+    </section>
+    <section class="auth-panel">
+      <form class="auth-form" data-mode="register">
+        <a class="back-link" href="index.html">← Kembali ke halaman awal</a>
+        <p class="eyebrow">AKUN BARU</p>
+        <h2>Daftar</h2>
+        <p>Lengkapi data berikut untuk membuat akun.</p>
+        <label>Nama lengkap<input name="name" autocomplete="name" required placeholder="Nama Anda" /></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required placeholder="nama@email.com" /></label>
+        <label>Password<input name="password" type="password" autocomplete="new-password" minlength="6" required placeholder="Minimal 6 karakter" /></label>
+        <label>Konfirmasi password<input name="confirmPassword" type="password" autocomplete="new-password" minlength="6" required placeholder="Ulangi password" /></label>
+        <p id="authMessage" class="form-message" role="alert"></p>
+        <button class="primary-button full-button" type="submit">Daftar sekarang</button>
+        <p class="auth-switch">Sudah punya akun? <a href="login.html">Masuk</a></p>
+      </form>
+    </section>
+  </main>
+  <script type="module" src="js/auth-page.js"></script>
+</body>
+</html>

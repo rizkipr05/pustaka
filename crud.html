@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#315c4b" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Kelola Buku — PustakaKu</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">P</span><span>PustakaKu<small>Temukan bacaan berikutnya</small></span></a>
+    <div class="top-actions">
+      <a class="nav-link" href="index.html">Halaman Awal</a>
+      <div class="user-menu">
+        <button class="user-menu-button" type="button" aria-expanded="false">
+          <span class="user-avatar">P</span><span class="user-menu-name">Akun</span><span class="menu-chevron">⌄</span>
+        </button>
+        <div class="user-dropdown">
+          <div class="dropdown-identity"><strong class="dropdown-name">Pengguna</strong><small class="dropdown-email">email</small></div>
+          <a href="profile.html"><span>♙</span> Lihat profil</a>
+          <button type="button" data-logout><span>↪</span> Keluar</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="crud-page">
+    <section class="crud-heading">
+      <div>
+        <p class="eyebrow">FIREBASE FIRESTORE</p>
+        <h1>Koleksi buku pribadi</h1>
+        <p id="userGreeting">Memeriksa akun...</p>
+      </div>
+      <button id="addCrudButton" class="primary-button" disabled>＋ Tambah buku</button>
+    </section>
+    <div id="crudMessage" class="status-message" role="status"></div>
+    <section id="crudGrid" class="book-grid"></section>
+  </main>
+
+  <dialog id="bookFormDialog" class="modal form-modal">
+    <button class="modal-close" id="closeCrudDialog" aria-label="Tutup">×</button>
+    <p class="eyebrow">DATA BUKU</p>
+    <h2 id="crudFormTitle">Tambah buku</h2>
+    <form id="crudForm">
+      <input name="id" type="hidden" />
+      <label>Judul buku<input name="title" required placeholder="Contoh: Laskar Pelangi" /></label>
+      <label>Nama penulis<input name="author" required placeholder="Nama penulis" /></label>
+      <label>Tahun terbit<input name="year" type="number" min="0" max="2100" required placeholder="2026" /></label>
+      <label>URL sampul<input name="cover" type="url" placeholder="https://..." /></label>
+      <label>Deskripsi<textarea name="description" rows="4" placeholder="Deskripsi singkat buku"></textarea></label>
+      <button class="primary-button full-button" type="submit">Simpan data</button>
+    </form>
+  </dialog>
+  <script type="module" src="js/crud.js"></script>
+</body>
+</html>

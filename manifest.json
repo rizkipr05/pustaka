@@ -1,0 +1,12 @@
+{
+  "name": "PustakaKu - Aplikasi Data Buku",
+  "short_name": "PustakaKu",
+  "description": "Cari dan kelola data buku dari JSON lokal dengan Firebase.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ee",
+  "theme_color": "#315c4b",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

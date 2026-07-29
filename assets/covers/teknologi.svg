@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850">
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#142d35"/><stop offset="1" stop-color="#277363"/></linearGradient><pattern id="p" width="55" height="55" patternUnits="userSpaceOnUse"><path d="M0 28h18l9-9 10 10h18M28 0v18l9 9-10 10v18" fill="none" stroke="#74c5ad" stroke-opacity=".18" stroke-width="2"/></pattern></defs>
+  <rect width="600" height="850" fill="url(#g)"/><rect width="600" height="850" fill="url(#p)"/>
+  <circle cx="300" cy="310" r="142" fill="none" stroke="#d7b45b" stroke-width="3"/><circle cx="300" cy="310" r="105" fill="none" stroke="#fff" stroke-opacity=".35"/>
+  <path d="M220 335l52-52 43 43 72-91M211 372h178" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="300" y="610" fill="#fff" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="7">TEKNOLOGI</text>
+  <text x="300" y="655" fill="#acd6ca" font-family="sans-serif" font-size="16" text-anchor="middle" letter-spacing="3">PUSTAKAKU</text>
+</svg>
